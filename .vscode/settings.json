@@ -1,0 +1,5 @@
+{
+    // 이 프로젝트의 소스/설정 파일은 CP949(EUC-KR 확장)로 저장됨
+    "files.encoding": "euckr",
+    "files.autoGuessEncoding": false
+}
